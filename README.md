@@ -58,6 +58,3 @@ Further profiling and testing are needed to establish performance improvements u
 3. Start Stellar Drive Demo.
 4. Check the MelonLoader logs for SDSTI startup messages.
 
-## Repository
-
-https://github.com/home-root/SDSTI
